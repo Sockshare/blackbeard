@@ -9,7 +9,7 @@ window.PORTFOLIO_CATALOG = {
       "title": "AiLabs: 2-in-1 Agentic IDE, Embedded SkillForge Studio & 41 Deterministic Auditors",
       "href": "projects/project_38.html",
       "image": "assets/images/ailabs_agentic_ide.jpg?v=1",
-      "badge": "Flagship 2-in-1 Agentic IDE • 41 Auditors • Guardrails Lab",
+      "badge": "Flagship 2-in-1 Agentic IDE • 41 Auditors • 60+12 Red & Blue Guardrails",
       "badgeClass": "badge-nexus",
       "categories": [
         "mcp",
@@ -17,14 +17,14 @@ window.PORTFOLIO_CATALOG = {
         "compliance",
         "cyber"
       ],
-      "summary": "Zero-dependency 11-page Multi-Provider Agentic Coding IDE & Security Workbench (Port 8120 in Run Nexus) natively embedding SkillForge AI Studio, 41 built-in deterministic auditors (AppSec, CloudSec, SOC, AI/Data, AST Code Quality, GRC) with parallel batch posture scoring & closed-loop ✨ Fix with AI, Local Binary RAG, chainable workflows, live SSE terminal & tool diffs, HTTP security header grader, MCP inspector, and 4-layer Ollama Guardrails Lab.",
-      "modalSummary": "AiLabs v2 (Port 8120) unites Local Ollama, Google Gemini, Anthropic Claude, and OpenAI across 11 dedicated pages and 22 native tools with zero pip dependencies. It natively mounts SkillForge AI (/builder), ships 41 deterministic SHA-256 auditors with parallel batch suites & closed-loop AI patch verification, extracts PDF/DOCX/XLSX/ZIP into Local RAG, chains automated workflow pipelines & scheduled monitors, tests live HTTP headers & MCP servers, and benchmarks 4-layer prompt-security defenses on Local Ollama.",
+      "summary": "Zero-dependency 11-page Multi-Provider Agentic Coding IDE & Security Workbench (Port 8120 in Run Nexus) natively embedding SkillForge AI Studio, 41 built-in deterministic auditors with parallel batch posture scoring & closed-loop ✨ Fix with AI, Local Binary RAG, chainable workflows & monitors, live SSE terminal & tool diffs, HTTP header grader, MCP inspector, and Red & Blue AI Guardrails Lab (60 Offensive Techniques + 12 Benign Controls).",
+      "modalSummary": "AiLabs v2 (Port 8120) unites Local Ollama, Google Gemini, Anthropic Claude, and OpenAI across 11 dedicated pages and 22 native tools with zero pip dependencies. It natively mounts SkillForge AI (/builder), ships 41 deterministic SHA-256 auditors with parallel batch suites & closed-loop AI patch verification, extracts PDF/DOCX/XLSX/ZIP into Local RAG, chains automated workflow pipelines & scheduled monitors, tests live HTTP headers & MCP servers, and verifies LLM guardrails with 60 offensive circumvention techniques across 12 OWASP/ATLAS classes + 12 benign controls + 4 anti-circumvention Blue switches.",
       "tech": [
         "11-Page Agentic IDE",
         "41 Deterministic Auditors",
         "Closed-Loop ✨ Fix with AI",
         "Embedded SkillForge Studio",
-        "4-Layer Ollama Guardrails Lab",
+        "Red & Blue Guardrails (60+12)",
         "Local RAG + MCP + HTTP Tester"
       ],
       "github": "https://github.com/Sockshare/ailabs"
@@ -949,7 +949,7 @@ window.PORTFOLIO_CATALOG = {
       "title": "AiLabs v2: Evolving into an 11-Page Zero-Dependency Agentic IDE with 41 Deterministic Auditors, Closed-Loop AI Remediation & a Local Ollama Guardrails Lab",
       "href": "stories/blog_31.html",
       "image": "assets/images/blog_31_img1.jpg?v=1",
-      "badge": "Agentic IDE v2 • 41 Deterministic Auditors • Local AI Guardrails",
+      "badge": "Agentic IDE v2 • 41 Deterministic Auditors • 60+12 Red & Blue Guardrails",
       "badgeClass": "badge-security",
       "categories": [
         "mcp",
@@ -958,7 +958,7 @@ window.PORTFOLIO_CATALOG = {
         "playbook"
       ],
       "readTime": "11 min read",
-      "summary": "How AiLabs evolved into an 11-page zero-pip Agentic IDE & Security Workbench: natively embedding SkillForge AI, 41 SHA-256 deterministic auditors with parallel batch posture scoring & closed-loop ✨ Fix with AI, pure-stdlib PDF/DOCX/XLSX/ZIP Local RAG, chainable workflows, live SSE tool diffs & terminal, HTTP header grading, and a 4-layer Local Ollama Guardrails Lab.",
+      "summary": "How AiLabs evolved into an 11-page zero-pip Agentic IDE & Security Workbench: natively embedding SkillForge AI, 41 SHA-256 deterministic auditors with parallel batch posture scoring & closed-loop ✨ Fix with AI, pure-stdlib PDF/DOCX/XLSX/ZIP Local RAG, chainable workflows & monitors, live SSE tool diffs & terminal, HTTP header grading, and an equal-measure Red & Blue AI Guardrails Lab (60 Offensive Techniques + 12 Benign Controls).",
       "ctaLabel": "Read Story"
     },
     {

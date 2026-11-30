@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Search, filter, and explore all 38 AI, Enterprise RAG, Model Context Protocol (MCP), Run Nexus, 3D Generative, and Cybersecurity engineering projects built by Julian Morrisette.">
-    <title>Projects Explorer (38) | Black Beard&#x27;s Portfolio</title>
+    <meta name="description" content="Search, filter, and explore all 39 AI, Enterprise RAG, Model Context Protocol (MCP), Run Nexus, 3D Generative, and Cybersecurity engineering projects built by Julian Morrisette.">
+    <title>Projects Explorer (39) | Black Beard&#x27;s Portfolio</title>
     <link href="assets/vendor/bootstrap.min.css?v=20261125v5" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="css/style.css?v=20261125v5">
@@ -24,10 +24,10 @@
                 <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="index.html#about">Methodology</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="projects.html">Projects (38)</a></li>
-                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog (31)</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="projects.html">Projects (39)</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog (32)</a></li>
                     <li class="nav-item ms-lg-2 my-2 my-lg-0">
-                        <button type="button" class="cmdk-trigger-btn" data-open-cmdk title="Instant Search across all 69 systems &amp; stories (Ctrl+K or /)">
+                        <button type="button" class="cmdk-trigger-btn" data-open-cmdk title="Instant Search across all 71 systems &amp; stories (Ctrl+K or /)">
                             <i class="fa-solid fa-magnifying-glass text-info"></i>
                             <span>Quick Jump...</span>
                             <span class="kbd-chip">&#8984;K</span>
@@ -49,7 +49,7 @@
     <header class="hero py-4">
         <div class="container">
             <div class="hero-kicker">
-                <i class="fa-solid fa-code-branch"></i> 38 Production &amp; Research Systems &bull; Searchable Multi-View Index
+                <i class="fa-solid fa-code-branch"></i> 39 Production &amp; Research Systems &bull; Searchable Multi-View Index
             </div>
             <h1 class="neon-text mb-2">Systems &amp; <span class="hero-gradient-span">Architecture Explorer</span></h1>
             <p class="neon-text-blue mb-0">
@@ -65,15 +65,15 @@
                 <div class="explorer-top-row">
                     <div class="explorer-search-wrap">
                         <i class="fa-solid fa-magnifying-glass"></i>
-                        <input type="text" id="explorer-search" class="explorer-search-input" placeholder="Search 38 systems by name, domain, or stack (e.g., RAG, BigQuery, MCP, SOC 2, CMMC, Three.js, #35)..." autocomplete="off">
+                        <input type="text" id="explorer-search" class="explorer-search-input" placeholder="Search 39 systems by name, domain, or stack (e.g., InsightOS, SQLite, RAG, MCP, SOC 2, CMMC, #39)..." autocomplete="off">
                         <button type="button" id="explorer-clear" class="explorer-clear-btn" aria-label="Clear search"><i class="fa-solid fa-xmark"></i></button>
                     </div>
                     <div class="explorer-controls-right">
                         <select id="explorer-sort" class="explorer-sort-select" aria-label="Sort projects">
-                            <option value="newest">Sort: Newest (#38 &rarr; #01)</option>
+                            <option value="newest">Sort: Newest (#39 &rarr; #01)</option>
                             <option value="flagship">Sort: Flagship First</option>
                             <option value="alpha">Sort: Title (A &rarr; Z)</option>
-                            <option value="oldest">Sort: Chronological (#01 &rarr; #38)</option>
+                            <option value="oldest">Sort: Chronological (#01 &rarr; #39)</option>
                         </select>
                         <div class="view-toggle-group" role="group" aria-label="View density">
                             <button type="button" class="view-toggle-btn active" data-explorer-view="grid" title="Visual Grid Cards">
@@ -90,23 +90,42 @@
                 </div>
 
                 <div class="filter-bar justify-content-start mb-0">
-                    <button class="filter-btn active" data-explorer-cat="all">All Systems (38)</button>
+                    <button class="filter-btn active" data-explorer-cat="all">All Systems (39)</button>
                     <button class="filter-btn" data-explorer-cat="flagship">&#9733; Flagships (6)</button>
-                    <button class="filter-btn" data-explorer-cat="compliance">Security, RAG &amp; GRC (9)</button>
+                    <button class="filter-btn" data-explorer-cat="compliance">Security, RAG &amp; GRC (10)</button>
                     <button class="filter-btn" data-explorer-cat="mcp">MCP &amp; Agentic Workflows (31)</button>
-                    <button class="filter-btn" data-explorer-cat="nexus">Run Nexus &amp; Local AI (32)</button>
+                    <button class="filter-btn" data-explorer-cat="nexus">Run Nexus &amp; Local AI (33)</button>
                     <button class="filter-btn" data-explorer-cat="media">3D, Robotics &amp; Media (16)</button>
                     <button class="filter-btn" data-explorer-cat="cyber">Cybersecurity &amp; OSINT (13)</button>
                 </div>
             </div>
 
             <div class="explorer-status-bar">
-                <div id="explorer-status-text">Showing <strong class="text-white">12</strong> of <strong class="text-info">38</strong> matching systems</div>
+                <div id="explorer-status-text">Showing <strong class="text-white">12</strong> of <strong class="text-info">39</strong> matching systems</div>
                 <div class="text-muted">Tip: Press <span class="kbd-chip">&#8984;K</span> or <span class="kbd-chip">/</span> anywhere to jump directly to any project or blog post.</div>
             </div>
 
             <div id="explorer-results-container" data-explorer-type="projects">
                 <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <div class="card h-100 d-flex flex-column">
+                        <a href="projects/project_39.html" class="card-img-wrapper d-block">
+                            <span class="card-id-ribbon">#39</span>
+                            <span class="card-flagship-ribbon"><i class="fa-solid fa-star me-1"></i>Flagship</span>
+                            <img src="assets/images/insight_os.jpg?v=1" class="card-img-top" loading="lazy" alt="InsightOS: Local-First Spreadsheet-to-SQLite App, SQL Workbench &amp; Verified AI">
+                        </a>
+                        <div class="card-body flex-grow-1">
+                            <span class="category-badge badge-nexus">Flagship Local-First Data App • SQL Workbench • Verified NL-to-SQL</span>
+                            <h5 class="card-title"><a href="projects/project_39.html" class="text-white text-decoration-none">InsightOS: Local-First Spreadsheet-to-SQLite App, SQL Workbench &amp; Verified AI</a></h5>
+                            <p class="card-text">Standalone local-first Spreadsheet-to-SQLite app (.xlsx/.xlsm/.xls/.ods/.csv/.tsv) with zero preloaded data, 3-layer read-only SQLite sandbox, direct SQL Workbench + 1-click Edit SQL, manual table links, live filtered Sum/Avg/Min-Max summaries, positive/negative SVG &amp; PNG charts, snapshots/undo, scheduled PDF/Excel reports, and double-checked NL-to-SQL over Local Ollama or schema-only optional Cloud AI (OpenAI, Gemini, Claude, OpenAI-compatible).</p>
+                            <div class="tech-stack-mini"><span class="tech-pill">Spreadsheet-to-SQLite</span><span class="tech-pill">3-Layer Read-Only Lock</span><span class="tech-pill">SQL Workbench</span><span class="tech-pill">Double-Checked NL-to-SQL</span><span class="tech-pill">+2</span></div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="https://github.com/Sockshare/insight-os" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-ghost"><i class="fa-brands fa-github"></i> GitHub</a>
+                            <a href="projects/project_39.html" class="btn-card-action btn-card-primary">Open System <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
                 <div class="col">
                     <div class="card h-100 d-flex flex-column">
                         <a href="projects/project_38.html" class="card-img-wrapper d-block">
@@ -309,24 +328,6 @@
                         </div>
                     </div>
                 </div>
-                <div class="col">
-                    <div class="card h-100 d-flex flex-column">
-                        <a href="projects/project_22.html" class="card-img-wrapper d-block">
-                            <span class="card-id-ribbon">#22</span>
-                            <img src="assets/images/storybook_studio.jpg" class="card-img-top" loading="lazy" alt="WonderBook Studio: AI Children&#x27;s Storybook Creator &amp; 3D Illustrated Reader">
-                        </a>
-                        <div class="card-body flex-grow-1">
-                            <span class="category-badge badge-media">GenAI Media &amp; Story Studio</span>
-                            <h5 class="card-title"><a href="projects/project_22.html" class="text-white text-decoration-none">WonderBook Studio: AI Children&#x27;s Storybook Creator &amp; 3D Illustrated Reader</a></h5>
-                            <p class="card-text">WonderBook Studio is an interactive AI children&#x27;s picture book creation studio and 3D illustrated reader. Every storybook, character, and spread is generated on the fly with bespoke AI artwork—combining live Pollinations/Flux neural illustration synthesis, OpenAI/Gemini multimodal pipelines, and a procedural multi-layer Studio Ghibli &amp; glowing watercolor SVG scene compositor so that no two books or spreads ever look the same. Includes an interactive character &amp; art-style wizard, one-click AI Artwork regeneration per page or full book, word-highlighted Web Speech read-aloud narration, and print-ready HTML/PDF storybook export.</p>
-                            <div class="tech-stack-mini"><span class="tech-pill">On-the-Fly AI Artwork</span><span class="tech-pill">3D Page-Turn Reader</span><span class="tech-pill">Bespoke Scene Compositor</span><span class="tech-pill">Read-Aloud Karaoke</span><span class="tech-pill">+1</span></div>
-                        </div>
-                        <div class="card-footer">
-                            <a href="https://github.com/Sockshare/storybook-studio" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-ghost"><i class="fa-brands fa-github"></i> GitHub</a>
-                            <a href="projects/project_22.html" class="btn-card-action btn-card-primary">Open System <i class="fa-solid fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-                </div>
                 </div>
             </div>
 
@@ -345,8 +346,8 @@
                 </div>
                 <div class="d-flex align-items-center gap-3">
                     <a class="nav-icon-link" href="index.html">Home</a>
-                    <a class="nav-icon-link" href="projects.html">Projects (38)</a>
-                    <a class="nav-icon-link" href="blog.html">Blog (31)</a>
+                    <a class="nav-icon-link" href="projects.html">Projects (39)</a>
+                    <a class="nav-icon-link" href="blog.html">Blog (32)</a>
                     <a class="nav-icon-link" href="https://github.com/sockshare" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
                     <a class="nav-icon-link" href="https://www.linkedin.com/in/julian-morrisette-1a4813b9/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
                 </div>
@@ -358,7 +359,7 @@
 
     <script src="assets/vendor/bootstrap.bundle.min.js?v=20261125v5"></script>
     <script src="assets/vendor/particles.min.js?v=20261125v5"></script>
-    <script src="js/catalog-data.js?v=20261130v9"></script>
+    <script src="js/catalog-data.js?v=20261130v10"></script>
     <script src="js/scripts.js?v=20261125v5"></script>
 </body>
 </html>

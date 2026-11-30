@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Inside InsightOS: Turning messy Excel, CSV, and ODS spreadsheets into a local-first SQLite app with a 3-layer read-only SQL sandbox, SQL Workbench, negative-value SVG/PNG charts, manual table links, and schema-only double-checked NL-to-SQL across Local Ollama and optional Cloud AI.">
+    <title>Inside InsightOS: Turning Messy Spreadsheets into a Verified Local-First SQLite App, SQL Workbench &amp; Schema-Only AI Analyst | Black Beard&#x27;s Blog</title>
+    <!-- Bootstrap 5 CSS (Self-Hosted for Zero-CDN-Failure Reliability) -->
+    <link href="../assets/vendor/bootstrap.min.css?v=20261125v5" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Cyber-Neon Stylesheet (Cache-Busted) -->
+    <link rel="stylesheet" href="../css/style.css?v=20261125v5">
+    <style>
+        .table-cyber {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 18px 0 26px 0;
+            font-size: 0.9rem;
+        }
+        .table-cyber th {
+            background: rgba(15, 23, 42, 0.94);
+            color: #38bdf8;
+            border: 1px solid rgba(148, 163, 184, 0.25);
+            padding: 11px 14px;
+            text-align: left;
+        }
+        .table-cyber td {
+            background: rgba(15, 23, 42, 0.58);
+            color: #cbd5e1;
+            border: 1px solid rgba(148, 163, 184, 0.2);
+            padding: 11px 14px;
+            vertical-align: top;
+        }
+        .principle-banner {
+            display: block;
+            background: linear-gradient(90deg, rgba(15, 23, 42, 0.95), rgba(30, 41, 59, 0.72));
+            border-left: 4px solid #10b981;
+            padding: 15px 18px;
+            margin: 18px 0;
+            border-radius: 8px;
+            color: #f8fafc;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <span class="brand-dot"></span>
+                Black Beard's Portfolio
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../index.html#about">Methodology</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../projects.html">Projects (39)</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="../blog.html">Blog (32)</a></li>
+                    <li class="nav-item ms-lg-2 my-2 my-lg-0">
+                        <button type="button" class="cmdk-trigger-btn" data-open-cmdk title="Instant Search across all 71 systems &amp; stories (Ctrl+K or /)">
+                            <i class="fa-solid fa-magnifying-glass text-info"></i>
+                            <span>Quick Jump...</span>
+                            <span class="kbd-chip">&#8984;K</span>
+                        </button>
+                    </li>
+                    <li class="nav-item ms-lg-1 d-flex align-items-center gap-1">
+                        <a class="nav-icon-link" href="https://github.com/sockshare" target="_blank" rel="noopener noreferrer" title="GitHub (@sockshare)" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a class="nav-icon-link" href="https://www.linkedin.com/in/julian-morrisette-1a4813b9/" target="_blank" rel="noopener noreferrer" title="LinkedIn — Julian Morrisette" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="breadcrumb-cyber mx-auto" style="max-width: 860px;">
+                <a href="../index.html">Home</a> <span>/</span>
+                <a href="../blog.html">Blog</a> <span>/</span>
+                <span>Story #32</span>
+            </div>
+
+            <article class="story-article">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                    <span class="category-badge badge-nexus mb-0">Local-First Data App &bull; 3-Layer SQL Sandbox &bull; Verified NL-to-SQL</span>
+                    <span class="mono-tag small text-secondary">
+                        <i class="fa-solid fa-user-astronaut me-1"></i>Julian Morrisette &bull;
+                        <i class="fa-regular fa-clock ms-1 me-1"></i>10 min read
+                    </span>
+                </div>
+
+                <h1>Inside InsightOS: Turning Messy Spreadsheets into a Verified Local-First SQLite App, SQL Workbench &amp; Schema-Only AI Analyst</h1>
+                <img src="../assets/images/blog_32_img1.jpg?v=1" class="story-hero-img" alt="InsightOS Architecture: Zero-Silent-Drop Spreadsheet-to-SQLite Ingestion, 3-Layer Read-Only SQL Sandbox, Schema-Only Local/Cloud AI Gateway, and SQL Workbench with Positive/Negative Telemetry Charts">
+
+                <p class="lead">
+                    Real-world operations run on messy multi-tab spreadsheets: stacked tables separated by blank rows, yearly tabs renamed halfway through a decade, summary “Total” rows sitting right below raw records, and ID columns whose names drift across sheets. Most “AI spreadsheet” wrappers try to shove CSV slices into a cloud prompt—leaking sensitive rows while returning unverified guesses. I built <a href="../projects/project_39.html" class="text-info">InsightOS</a> (<a href="https://github.com/Sockshare/insight-os" target="_blank" rel="noopener noreferrer" class="text-info">GitHub: Sockshare/insight-os</a>) to invert that entire model: promote every workbook into a clean local SQLite database with zero silent drops, verify every AI-drafted query deterministically behind a <strong>3-layer read-only SQL sandbox</strong>, and pair local-first Ollama privacy with optional <strong>schema-only Cloud AI</strong> and a direct <strong>SQL Workbench</strong>.
+                </p>
+
+                <div class="principle-banner">
+                    <strong>Core Architectural Invariant:</strong> The model never touches raw table rows and never mutates data. Only deterministic SQL executes over your rows—checked by non-LLM rules, optionally double-checked by an independent second draft, and always editable in one click inside the SQL Workbench.
+                </div>
+
+                <h2>1. Zero-Silent-Drop Ingestion &amp; Manual Table Relationships</h2>
+                <p>
+                    InsightOS launches completely blank—zero preloaded sample records, zero bundled datasets—so it is safe to deploy anywhere as a standalone tool. Drop in <code>.xlsx</code> (row-streamed to keep memory low even on 200,000-row files), <code>.xlsm</code>, <code>.xls</code>, <code>.ods</code>, <code>.csv</code>, or <code>.tsv</code> files and <code>insightos/ingest.py</code> plus <code>insightos/model.py</code> normalize every sheet into SQLite while surfacing every judgment call on a transparent Review screen:
+                </p>
+
+                <table class="table-cyber">
+                    <thead>
+                        <tr>
+                            <th>Pipeline Layer</th>
+                            <th>Module</th>
+                            <th>What It Guarantees</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Streaming Ingestion &amp; Deduplication</strong></td>
+                            <td><code>ingest.py</code>, <code>reimport.py</code></td>
+                            <td>Splits stacked tables on a single sheet, isolates footer “Total” rows, flags unreadable cells instead of dropping them silently, and skips already-imported sheets so totals never double-count.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Logical Views &amp; Manual Links</strong></td>
+                            <td><code>model.py</code>, <code>setup.js</code></td>
+                            <td>Merges multi-year sheets (e.g., 2024/2025/2026) into unified queryable views, deduplicates people across IDs and names, and lets analysts define custom <strong>+ Add link…</strong> joins across mismatched column names—preserved across schema refreshes.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>3-Layer Read-Only SQL Sandbox</strong></td>
+                            <td><code>guard.py</code></td>
+                            <td>Enforces (1) a read-only SQLite connection, (2) a database-level authorizer blocking writes and internal bookkeeping tables, and (3) a single-<code>SELECT</code> AST parser with strict row and execution-time caps.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Deterministic Query Verification</strong></td>
+                            <td><code>sqlcheck.py</code>, <code>nlq.py</code></td>
+                            <td>Validates every filter value against real stored pick-lists, repairs capitalization automatically, detects inflated/dropping joins, flags sparse year columns and missing concepts, and cross-checks via an independent second SQL draft.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Schema-Only AI Gateway</strong></td>
+                            <td><code>llm.py</code>, <code>appsettings.py</code></td>
+                            <td>Defaults to local Ollama (<code>qwen2.5-coder:7b</code>) with background warm-up ETA; optionally connects to OpenAI, Gemini, Claude, or any OpenAI-compatible API via stdlib HTTP with <code>0600</code> local key storage and masked API responses—sending only table/column schemas and pick-lists.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>2. Direct SQL Workbench + Escape Hatch From Every AI Answer</h2>
+                <p>
+                    Even the best NL-to-SQL pipeline hits an edge case where an analyst simply wants to tweak a <code>WHERE</code> clause, adjust a <code>GROUP BY</code>, or inspect a join manually. InsightOS treats direct SQL as a first-class citizen:
+                </p>
+                <ul>
+                    <li><strong>Dedicated Read-Only SQL Workbench (<code>POST /api/ws/{ws}/sql</code> + <code>sql.js</code>):</strong> Includes a clickable table/column schema sidebar, instant tabular results, automatic bar/line charting, 1-click pinning to the live Overview dashboard, and direct CSV/Excel/SVG/PNG downloads—running through the exact same 3-layer read-only lock as AI queries.</li>
+                    <li><strong>1-Click “Edit SQL” Bridge:</strong> Every AI answer on the Ask page, every pinned Overview card, and every query-inspection modal includes an <strong>Edit SQL</strong> button that carries the query straight into the SQL Workbench—turning black-box answers into inspectable, reusable analyses.</li>
+                    <li><strong>Zero-AI Full Utility:</strong> Even without Ollama or any cloud API key configured, every other workflow—importing, editing with typo-catching forms, live filtered column summaries (<strong>Sum · Avg · Min–Max</strong>), anomaly scans, SQL Workbench, Overview charts, snapshots/undo, and scheduled Excel/PDF reports—works locally out of the box.</li>
+                </ul>
+
+                <h2>3. Negative-Value Charting, SVG/PNG Export &amp; Live Data Summaries</h2>
+                <p>
+                    Financial variances, net changes, refunds, and deficits break naive chart libraries that clamp every axis to zero. In <code>static/js/charts.js</code>, both bar and line charts compute true signed baselines—rendering positive bars upward, negative bars downward from a crisp zero-axis line, accurate hover/label positioning, and <strong>1-click SVG and 2x-DPI PNG downloads</strong> from Ask answers, Overview cards, and SQL Workbench results. On the Data table view, <code>crud.py</code> computes live <strong>Sum, Average, and Min–Max</strong> metrics directly over whatever search query or column filters are active, while <code>ask.js</code> provides searchable, paginated Ask history with per-answer deletion.
+                </p>
+
+                <h2>4. Measured Verification: 184 Unit Tests, 108 Chart Checks &amp; 62 UI Steps</h2>
+                <p>
+                    Every standalone upgrade was verified across backend, geometry, and browser-DOM layers before public release:
+                </p>
+                <ul>
+                    <li><strong>184 / 184 Python Unit &amp; Live-HTTP API Tests:</strong> Covers ingestion, stacked tables, <code>.xls</code>/<code>.ods</code> parity, 3-layer read-only lock enforcement, SQL Workbench execution, schema-only cloud provider payloads &amp; masked credentials, manual table links surviving refresh, filtered numeric summaries, and Ask history pagination/deletion.</li>
+                    <li><strong>38 / 38 Self-Test Integrity Checks &amp; 108 / 108 Chart Geometry Checks:</strong> Exercises positive-only, negative-only, and mixed-sign bar/line layouts across 9 viewport widths with zero label collisions or clipping.</li>
+                    <li><strong>7 / 7 Node/jsdom End-to-End UI Journeys (62 / 62 Steps, 0 Page Errors):</strong> Drives the complete user experience from a clean empty start screen through workbook drag-and-drop, Review, Data editing, People deduplication, SQL Workbench, AI settings, and Overview pinning.</li>
+                </ul>
+
+                <hr class="border-secondary opacity-25 my-4">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+                    <a href="blog_31.html" class="btn-cyber-outline">
+                        <i class="fa-solid fa-arrow-left"></i> Previous: AiLabs v2 &amp; RailTester (Story #31)
+                    </a>
+                    <a href="../projects/project_39.html" class="btn-cyber-outline">
+                        <i class="fa-solid fa-database"></i> View InsightOS System (#39)
+                    </a>
+                    <a href="../blog.html" class="btn-card-action btn-card-primary">
+                        View All 32 Blog Stories &amp; Playbooks <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Interactive Neural Particle Network -->
+    <div id="interactive-particle-container"></div>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+                <div class="text-md-start">
+                    <strong class="text-white">Julian Morrisette &mdash; Black Beard's Portfolio</strong>
+                    <div class="small text-secondary">AI Systems Architect &bull; LLM &amp; MCP Workflow Engineer &bull; Security Automation</div>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="https://github.com/sockshare" target="_blank" rel="noopener noreferrer" class="footer-social-link" title="GitHub (@sockshare)">
+                        <i class="fa-brands fa-github me-1"></i> GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/julian-morrisette-1a4813b9/" target="_blank" rel="noopener noreferrer" class="footer-social-link" title="LinkedIn — Julian Morrisette">
+                        <i class="fa-brands fa-linkedin me-1"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/vendor/bootstrap.bundle.min.js?v=20261125v5"></script>
+    <script src="../assets/vendor/particles.min.js?v=20261125v5"></script>
+    <script src="../js/catalog-data.js?v=20261130v10"></script>
+    <script src="../js/scripts.js?v=20261125v5"></script>
+</body>
+</html>

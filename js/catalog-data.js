@@ -3,9 +3,34 @@
 window.PORTFOLIO_CATALOG = {
   "projects": [
     {
-      "id": 38,
+      "id": 39,
       "flagship": true,
       "flagshipRank": 0,
+      "title": "InsightOS: Local-First Spreadsheet-to-SQLite App, SQL Workbench & Verified AI",
+      "href": "projects/project_39.html",
+      "image": "assets/images/insight_os.jpg?v=1",
+      "badge": "Flagship Local-First Data App • SQL Workbench • Verified NL-to-SQL",
+      "badgeClass": "badge-nexus",
+      "categories": [
+        "nexus",
+        "compliance"
+      ],
+      "summary": "Standalone local-first Spreadsheet-to-SQLite app (.xlsx/.xlsm/.xls/.ods/.csv/.tsv) with zero preloaded data, 3-layer read-only SQLite sandbox, direct SQL Workbench + 1-click Edit SQL, manual table links, live filtered Sum/Avg/Min-Max summaries, positive/negative SVG & PNG charts, snapshots/undo, scheduled PDF/Excel reports, and double-checked NL-to-SQL over Local Ollama or schema-only optional Cloud AI (OpenAI, Gemini, Claude, OpenAI-compatible).",
+      "modalSummary": "InsightOS (Port 8113) turns Excel, ODS, and CSV workbooks into a private standalone SQLite database app with zero silent drops, automatic deduplication, and manual cross-table link building. Analysts can browse and edit records with live filtered Sum/Avg/Min-Max summaries, run read-only SELECT queries directly in SQL Workbench behind a 3-layer SQLite lock, export positive/negative charts as SVG or PNG, schedule Excel/PDF reports, and ask plain-English questions via double-checked NL-to-SQL powered by Local Ollama by default or opt-in schema-only Cloud AI (OpenAI, Gemini, Claude, or OpenAI-compatible endpoints)—backed by 184 unit/API tests and 62 UI journey steps.",
+      "tech": [
+        "Spreadsheet-to-SQLite",
+        "3-Layer Read-Only Lock",
+        "SQL Workbench",
+        "Double-Checked NL-to-SQL",
+        "Ollama + Schema-Only Cloud AI",
+        "SVG/PNG Charts & Reports"
+      ],
+      "github": "https://github.com/Sockshare/insight-os"
+    },
+    {
+      "id": 38,
+      "flagship": true,
+      "flagshipRank": 1,
       "title": "AiLabs: 2-in-1 Agentic IDE, Embedded SkillForge Studio & 41 Deterministic Auditors",
       "href": "projects/project_38.html",
       "image": "assets/images/ailabs_agentic_ide.jpg?v=1",
@@ -81,7 +106,7 @@ window.PORTFOLIO_CATALOG = {
     {
       "id": 35,
       "flagship": true,
-      "flagshipRank": 2,
+      "flagshipRank": 3,
       "title": "Zero-Leak RAG Lab: Identity-Aware Enterprise Grounding & RLS Studio",
       "href": "projects/project_35.html",
       "image": "assets/images/zero_leak_rag_lab.jpg?v=1",
@@ -107,7 +132,7 @@ window.PORTFOLIO_CATALOG = {
     {
       "id": 34,
       "flagship": true,
-      "flagshipRank": 3,
+      "flagshipRank": 4,
       "title": "TrustForge SOC 2: Autonomous SOC 2 Type II Audit, 7-Gate Exception Triage & Privacy Crosswalk Studio",
       "href": "projects/project_34.html",
       "image": "assets/images/trustforge_soc2.jpg?v=8",
@@ -133,7 +158,7 @@ window.PORTFOLIO_CATALOG = {
     {
       "id": 33,
       "flagship": true,
-      "flagshipRank": 1,
+      "flagshipRank": 2,
       "title": "SkillForge AI: 1:1 Skill Builder (skill-creator) & Multi-Skill Orchestrator Studio",
       "href": "projects/project_33.html",
       "image": "assets/images/skillforge_ai.jpg?v=8",
@@ -579,7 +604,7 @@ window.PORTFOLIO_CATALOG = {
     {
       "id": 7,
       "flagship": true,
-      "flagshipRank": 4,
+      "flagshipRank": 5,
       "title": "Run Nexus & Skill Holders Studio",
       "href": "projects/project_7.html",
       "image": "assets/images/run_nexus.jpg",
@@ -602,8 +627,8 @@ window.PORTFOLIO_CATALOG = {
     },
     {
       "id": 8,
-      "flagship": true,
-      "flagshipRank": 5,
+      "flagship": false,
+      "flagshipRank": 999,
       "title": "SAFER AI Workbench & CMMC Multi-Agent Engine",
       "href": "projects/project_8.html",
       "image": "assets/images/safer_cmmc.jpg",
@@ -943,9 +968,27 @@ window.PORTFOLIO_CATALOG = {
   ],
   "stories": [
     {
-      "id": 31,
+      "id": 32,
       "featured": true,
       "featuredRank": 0,
+      "title": "Inside InsightOS: Turning Messy Spreadsheets into a Verified Local-First SQLite App, SQL Workbench & Schema-Only AI Analyst",
+      "href": "stories/blog_32.html",
+      "image": "assets/images/blog_32_img1.jpg?v=1",
+      "badge": "Local-First Data App • 3-Layer SQL Sandbox • Verified NL-to-SQL",
+      "badgeClass": "badge-nexus",
+      "categories": [
+        "llm",
+        "security",
+        "playbook"
+      ],
+      "readTime": "10 min read",
+      "summary": "How I engineered InsightOS to turn messy Excel, CSV, and ODS workbooks into a private SQLite database app with zero silent drops, a 3-layer read-only SQLite sandbox, direct SQL Workbench with 1-click Edit SQL, manual table links, positive/negative SVG & PNG charts, and double-checked NL-to-SQL over Local Ollama or schema-only optional Cloud AI.",
+      "ctaLabel": "Read Story"
+    },
+    {
+      "id": 31,
+      "featured": true,
+      "featuredRank": 1,
       "title": "AiLabs v2: Evolving into a 12-Page Zero-Dependency Agentic IDE with 41 Deterministic Auditors, Guardrails Lab & RailTester",
       "href": "stories/blog_31.html",
       "image": "assets/images/blog_31_img1.jpg?v=1",
@@ -964,7 +1007,7 @@ window.PORTFOLIO_CATALOG = {
     {
       "id": 30,
       "featured": true,
-      "featuredRank": 1,
+      "featuredRank": 2,
       "title": "Architecting AiLabs: Building a Clean-Room, 4-Provider Agentic Coding IDE with 22 Native Tools, Git-Worktree Subagents & Lazy MCP",
       "href": "stories/blog_30.html",
       "image": "assets/images/blog_30_img1.jpg?v=1",
@@ -983,7 +1026,7 @@ window.PORTFOLIO_CATALOG = {
     {
       "id": 29,
       "featured": true,
-      "featuredRank": 2,
+      "featuredRank": 3,
       "title": "Inside SkillForge AI v2: Replicating the Complete skill-creator Lifecycle & Multi-Skill Orchestration Across Ollama, Gemini, Claude & OpenAI",
       "href": "stories/blog_29.html",
       "image": "assets/images/blog_29_img1.jpg?v=1",
@@ -1037,7 +1080,7 @@ window.PORTFOLIO_CATALOG = {
     {
       "id": 26,
       "featured": true,
-      "featuredRank": 3,
+      "featuredRank": 4,
       "title": "Defeating the “Confused Deputy” in Enterprise RAG & Compiling Web Apps into Live MCP Agent Skills",
       "href": "stories/blog_26.html",
       "image": "assets/images/blog_26_img1.jpg?v=1",
@@ -1056,7 +1099,7 @@ window.PORTFOLIO_CATALOG = {
     {
       "id": 25,
       "featured": true,
-      "featuredRank": 4,
+      "featuredRank": 5,
       "title": "Defeating Stochasticity: From Manual Audits to a Byte-for-Byte Deterministic End-to-End AI Skill Workflow",
       "href": "stories/blog_25.html",
       "image": "assets/images/blog_25_img1.jpg?v=3",
@@ -1074,8 +1117,8 @@ window.PORTFOLIO_CATALOG = {
     },
     {
       "id": 24,
-      "featured": true,
-      "featuredRank": 5,
+      "featured": false,
+      "featuredRank": 999,
       "title": "From Web Apps to Deterministic Agent Skills & Autonomous SOC 2 Type II Audit Studios: Engineering SkillForge AI and TrustForge SOC 2",
       "href": "stories/blog_24.html",
       "image": "assets/images/blog_24_img1.jpg?v=8",

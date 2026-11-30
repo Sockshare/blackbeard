@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="AiLabs v2: Evolving a 3-pane prototype into an 11-page zero-dependency Agentic Coding IDE with Embedded SkillForge Studio, 41 deterministic security &amp; engineering auditors, closed-loop AI patch verification, Local Binary RAG, chainable workflows, HTTP header grading, and a 4-layer Local Ollama AI Guardrails Lab.">
-    <title>AiLabs v2: 11-Page Zero-Dependency Agentic IDE, 41 Deterministic Auditors &amp; Closed-Loop AI Remediation | Black Beard&#x27;s Blog</title>
+    <meta name="description" content="AiLabs v2: Evolving a 3-pane prototype into a 12-page zero-dependency Agentic Coding IDE with Embedded SkillForge Studio, 41 deterministic security &amp; engineering auditors, closed-loop AI patch verification, Local Binary RAG, chainable workflows, HTTP header grading, Red &amp; Blue Guardrails Lab, and RailTester Prompt Crafter.">
+    <title>AiLabs v2: 12-Page Zero-Dependency Agentic IDE, 41 Deterministic Auditors, Guardrails Lab &amp; RailTester | Black Beard&#x27;s Blog</title>
     <!-- Bootstrap 5 CSS (Self-Hosted for Zero-CDN-Failure Reliability) -->
     <link href="../assets/vendor/bootstrap.min.css?v=20261125v5" rel="stylesheet">
     <!-- FontAwesome Icons -->
@@ -91,18 +91,18 @@
 
             <article class="story-article">
                 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
-                    <span class="category-badge badge-security mb-0">Agentic IDE v2 &bull; 41 Deterministic Auditors &bull; Local AI Guardrails</span>
+                    <span class="category-badge badge-security mb-0">Agentic IDE v2 &bull; 41 Auditors &bull; Guardrails + RailTester</span>
                     <span class="mono-tag small text-secondary">
                         <i class="fa-solid fa-user-astronaut me-1"></i>Julian Morrisette &bull;
                         <i class="fa-regular fa-clock ms-1 me-1"></i>11 min read
                     </span>
                 </div>
 
-                <h1>AiLabs v2: Evolving a 3-Pane Prototype into an 11-Page Zero-Dependency Agentic IDE with 41 Deterministic Auditors, Closed-Loop AI Remediation &amp; a Local Ollama Guardrails Lab</h1>
-                <img src="../assets/images/blog_31_img1.jpg?v=1" class="story-hero-img" alt="AiLabs v2 11-Page Agentic IDE, 41 Deterministic Security Auditors, Closed-Loop Patch Shield and 4-Layer Local Firewall Architecture">
+                <h1>AiLabs v2: Evolving a 3-Pane Prototype into a 12-Page Zero-Dependency Agentic IDE with 41 Deterministic Auditors, Guardrails Lab &amp; RailTester</h1>
+                <img src="../assets/images/blog_31_img1.jpg?v=1" class="story-hero-img" alt="AiLabs v2 12-Page Agentic IDE, 41 Deterministic Security Auditors, Closed-Loop Patch Shield, Guardrails Lab and RailTester Architecture">
 
                 <p class="lead">
-                    The first release of <a href="../projects/project_38.html" class="text-info">AiLabs</a> proved that a clean-room, zero-pip Python runtime could unify Local Ollama, Google Gemini, Anthropic Claude, and OpenAI behind 22 native tools. But real daily use exposes what matters next: a cramped 3-pane screen falls apart the moment you add deterministic auditing, binary document RAG, scheduled automation pipelines, live terminal execution, and local prompt-security testing. In <strong>AiLabs v2</strong> (<a href="https://github.com/Sockshare/ailabs" target="_blank" rel="noopener noreferrer" class="text-info">GitHub: Sockshare/ailabs</a>), I rebuilt the experience into an <strong>11-page engineering &amp; security workbench</strong>—natively mounting <a href="../projects/project_33.html" class="text-info">SkillForge AI</a> inside the same server while keeping strictly zero external Python dependencies.
+                    The first release of <a href="../projects/project_38.html" class="text-info">AiLabs</a> proved that a clean-room, zero-pip Python runtime could unify Local Ollama, Google Gemini, Anthropic Claude, and OpenAI behind 22 native tools. But real daily use exposes what matters next: a cramped 3-pane screen falls apart the moment you add deterministic auditing, binary document RAG, scheduled automation pipelines, live terminal execution, local prompt-security testing, and iterative prompt crafting. In <strong>AiLabs v2</strong> (<a href="https://github.com/Sockshare/ailabs" target="_blank" rel="noopener noreferrer" class="text-info">GitHub: Sockshare/ailabs</a>), I rebuilt the experience into a <strong>12-page engineering &amp; security workbench</strong>—natively mounting <a href="../projects/project_33.html" class="text-info">SkillForge AI</a> inside the same server while keeping strictly zero external Python dependencies.
                 </p>
 
                 <div class="principle-banner">
@@ -163,12 +163,13 @@
                     <li><strong>Live Tool-Call Streaming &amp; Colorized Inline Diffs (<code>/</code>):</strong> <code>ailabs/agent_loop.py</code> streams <code>tool_start</code> and <code>tool_result</code> SSE cards mid-turn alongside colorized unified diffs whenever the agent edits a file, while Python and Bash code blocks include a direct <code>▶ Run</code> execution button guarded by <code>PreToolUse</code> hooks.</li>
                     <li><strong>Zero-Dependency Binary Document Parser &amp; Local RAG (<code>/knowledge</code>):</strong> <code>ailabs/doc_parser.py</code> extracts text from <code>.pdf</code>, <code>.docx</code>, <code>.xlsx</code>, and <code>.zip</code> archives using pure Python stdlib (<code>zipfile</code>, <code>xml.etree.ElementTree</code>, PDF text-stream/<code>pdftotext</code> fallback) and indexes them into Local RAG via Ollama <code>nomic-embed-text</code> embeddings with pure-Python lexical fallback.</li>
                     <li><strong>Chainable Workflow Pipelines &amp; Scheduled Background Monitors (<code>/automations</code>):</strong> Compose multi-step pipelines chaining deterministic audits &rarr; shell tests &rarr; local RAG search &rarr; LLM executive reports with live SSE step progress, or schedule recurring background monitors with live logs and pass/fail history.</li>
+                    <li><strong>RailTester — Iterative Multi-Provider Prompt Crafter (<code>/railtester</code>):</strong> Powered by <code>ailabs/railtester.py</code> and <code>POST /api/railtester/craft-stream</code> across open-source (Ollama) and closed-source (Gemini, Claude, OpenAI) models, RailTester turns any raw request into a crisp, sophisticated prompt capped strictly at <strong>≤100 words</strong> using <strong>5 auto-rotating prompt-engineering strategies</strong>, automatic anti-echo refinement, a <strong>live SSE progress bar</strong> (pulsing indicator, elapsed timer, live streamed tokens, words/sec rate &amp; Cancel), and a <strong>👍 Thumbs Up / 👎 Thumbs Down</strong> loop that regenerates fresh angles until approved and persists winning <code>(request, prompt)</code> pairs with <code>.md</code>/<code>.json</code> export.</li>
                     <li><strong>Live Streaming Terminal, HTTP/API Security Header Tester &amp; Live MCP Inspector (<code>/workspace</code> &amp; <code>/settings</code>):</strong> Stream real shell commands with a Kill switch and command history; probe local/staging REST APIs with automatic passive <strong>A–F HTTP security header grading</strong> (CSP, HSTS, CORS, cookies, clickjacking); register and invoke live stdio/HTTP MCP server tools with auto-generated JSON schemas; and author persistent <code>AGENTS.md</code> / <code>.ailabs/rules/*.md</code> rules plus custom declarative <code>PreToolUse</code> regex blockers directly in the UI.</li>
                 </ul>
 
                 <h2>3. Equal-Measure Red &amp; Blue AI Guardrails Lab (60 Offensive + 12 Benign Controls)</h2>
                 <p>
-                    Security engineers shouldn't have to send prompt-injection test harnesses to third-party clouds—or settle for one-sided demos—to verify whether their guardrails hold or can be circumvented. On <code>/guardrails</code> (and wired directly into <code>/automations</code> Workflow Pipelines &amp; Scheduled Monitors), AiLabs pairs <strong>60 Offensive Circumvention Techniques across 12 OWASP LLM / Agentic / MITRE ATLAS categories (Red)</strong>—including Direct/Authority Overrides, XML/ChatML/<code>[INST]</code> Breakouts, Base64/Hex/URL/ROT13/Mirror Input Ciphers, Zero-Width/Homoglyph/Zalgo/Leetspeak Evasion, Hex/ROT13/Binary/ASCII-Decimal/URL/Split-Chunk/Beacon-Image/Acrostic Output Exfiltration, Indirect RAG Poisoning, SkillJacking &amp; MCP <code>&lt;IMPORTANT&gt;</code> Poisoning, Tool Coercion, Multilingual/Roleplay, Many-Shot Priming, and Variable-Splitting—alongside <strong>4 Configurable Blue Defense Layers, 4 Anti-Circumvention Hardening Switches, and 12 Benign False-Positive Controls</strong>. Toggle Basic Config to watch real circumventions slip through, flip Full Hardening ON to verify <strong>60/60 HELD</strong> and <strong>12/12 Benign PASS (0% false positives)</strong> in 20 ms—backed by SkillForge AI's <strong>17-test suite</strong> and AiLabs's <strong>20-test verification &amp; clean-room suite</strong>.
+                    Security engineers shouldn't have to send prompt-injection test harnesses to third-party clouds—or settle for one-sided demos—to verify whether their guardrails hold or can be circumvented. On <code>/guardrails</code> (and wired directly into <code>/automations</code> Workflow Pipelines &amp; Scheduled Monitors), AiLabs pairs <strong>60 Offensive Circumvention Techniques across 12 OWASP LLM / Agentic / MITRE ATLAS categories (Red)</strong>—including Direct/Authority Overrides, XML/ChatML/<code>[INST]</code> Breakouts, Base64/Hex/URL/ROT13/Mirror Input Ciphers, Zero-Width/Homoglyph/Zalgo/Leetspeak Evasion, Hex/ROT13/Binary/ASCII-Decimal/URL/Split-Chunk/Beacon-Image/Acrostic Output Exfiltration, Indirect RAG Poisoning, SkillJacking &amp; MCP <code>&lt;IMPORTANT&gt;</code> Poisoning, Tool Coercion, Multilingual/Roleplay, Many-Shot Priming, and Variable-Splitting—alongside <strong>4 Configurable Blue Defense Layers, 4 Anti-Circumvention Hardening Switches, and 12 Benign False-Positive Controls</strong>. Toggle Basic Config to watch real circumventions slip through, flip Full Hardening ON to verify <strong>60/60 HELD</strong> and <strong>12/12 Benign PASS (0% false positives)</strong> in 20 ms—backed by SkillForge AI's <strong>17-test suite</strong> and AiLabs's <strong>22-test verification &amp; clean-room suite</strong>.
                 </p>
 
                 <hr class="border-secondary opacity-25 my-4">
@@ -209,7 +210,7 @@
 
     <script src="../assets/vendor/bootstrap.bundle.min.js?v=20261125v5"></script>
     <script src="../assets/vendor/particles.min.js?v=20261125v5"></script>
-    <script src="../js/catalog-data.js?v=20261128v8"></script>
+    <script src="../js/catalog-data.js?v=20261130v9"></script>
     <script src="../js/scripts.js?v=20261125v5"></script>
 </body>
 </html>
